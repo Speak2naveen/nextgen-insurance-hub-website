@@ -1,0 +1,32 @@
+# NextGen Insurance Hub
+
+NextGen Insurance Hub provides independent insurance guidance for individuals and families in India. The service helps people understand policy options, premiums, policy wording, exclusions and claim conditions before making an insurance decision.
+
+## Advisory services
+
+- **Term Life Insurance:** Guidance on cover amount, policy terms, exclusions and premiums.
+- **Health Insurance:** Help comparing benefits, cover limits, waiting periods, exclusions, co-payments and hospital networks.
+- **Car Insurance:** Reviews of car cover, renewal options and available add-ons.
+- **Bike Insurance:** Guidance on two-wheeler cover, add-ons and renewal requirements.
+- **Policy Wording & Waiting Period Reviews:** Plain-language explanations of policy wording, important conditions and waiting periods.
+
+## Service area
+
+Based in Bengaluru, India, NextGen Insurance Hub supports individuals and families across India. Consultations are available by phone or WhatsApp.
+
+## Main page structure
+
+- **Home:** Overview of the advisory service and booking options.
+- **Insurance:** Health, car, bike and term life insurance guidance.
+- **Premium calculator:** Indicative term life, health and motor premium estimates.
+- **Why NextGen:** Approach to clear explanations and ongoing support.
+- **How it works:** Three steps from the initial discussion to reviewing options.
+- **Meet your advisor:** Background and contact details for Naveen Kumar.
+- **Book a call:** Request a free 15-minute clarity call.
+- **FAQs:** Answers about consultations, insurance comparisons, policy terms and premiums.
+- **Contact:** Phone and WhatsApp contact options.
+
+## Website
+
+- Homepage: https://www.nextgeninsurancehub.in/
+- Sitemap: https://www.nextgeninsurancehub.in/sitemap.xml
