@@ -173,7 +173,7 @@ button,input,select,textarea{font:inherit}
 .advisor-copy p{font-size:14px;line-height:1.85;color:var(--muted);margin:0 0 15px}
 .advisor-badges{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0;margin:24px 0 0}
 .advisor-badges li{padding:9px 12px;border:1px solid #dce8f0;border-radius:999px;background:white;color:var(--navy);font-size:11px;font-weight:700}
-.booking-section{padding:74px 0;background:linear-gradient(135deg,#0b2f66,#0b3d78)}
+.booking-section{padding:74px 0;background-color:#0b2f66;background-image:linear-gradient(135deg,rgba(11,47,102,.2),rgba(11,61,120,.2)),url("assets/booking-background.png");background-position:center;background-size:cover;background-repeat:no-repeat}
 .booking-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
 .eyebrow-light{color:#8ed5ad}
 .eyebrow-light .eyebrow-dot{background:#8ed5ad;box-shadow:0 0 0 5px rgba(142,213,173,.13)}
