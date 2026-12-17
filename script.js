@@ -4,6 +4,41 @@ window.si = window.si || function () {
   (window.siq = window.siq || []).push(arguments);
 };
 
+const themeToggle = document.querySelector(".theme-toggle");
+const themePreferenceKey = "nextgen-theme";
+let currentTheme = "light";
+
+try {
+  currentTheme = localStorage.getItem(themePreferenceKey) === "dark" ? "dark" : "light";
+} catch (error) {
+  console.error("Unable to read the saved theme preference.", error);
+}
+
+document.documentElement.dataset.theme = currentTheme;
+
+function updateThemeToggle() {
+  const nextTheme = currentTheme === "dark" ? "light" : "dark";
+  const label = `Switch to ${nextTheme} mode`;
+  themeToggle?.setAttribute("aria-label", label);
+  themeToggle?.setAttribute("title", label);
+  themeToggle?.setAttribute("aria-pressed", String(currentTheme === "dark"));
+  const text = themeToggle?.querySelector(".theme-toggle-label");
+  if (text) text.textContent = `${nextTheme[0].toUpperCase()}${nextTheme.slice(1)} mode`;
+}
+
+updateThemeToggle();
+themeToggle?.addEventListener("click", () => {
+  currentTheme = currentTheme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = currentTheme;
+  updateThemeToggle();
+
+  try {
+    localStorage.setItem(themePreferenceKey, currentTheme);
+  } catch (error) {
+    console.error("Unable to save the theme preference.", error);
+  }
+});
+
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".primary-nav");
 
