@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2f66">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Estimate indicative term life, health and motor insurance premiums with NextGen Insurance Hub. Estimates are for comparison and are not insurer quotes.">
+  <link rel="canonical" href="https://www.nextgeninsurancehub.in/insurance-premium-calculator/">
+  <title>Insurance Premium Calculator | Term, Health &amp; Motor | NextGen Insurance Hub</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topline"><div class="container topline-inner"><span>Clear guidance. Confident choices. Protection for what matters.</span></div></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="NextGen Insurance Hub home"><img src="/assets/nextgen-shield.png" alt="NextGen Insurance Hub Logo" class="brand-mark" width="1234" height="1275"><span class="brand-copy"><span class="brand-name"><span>Next</span><span class="brand-green">Gen</span></span><span class="brand-sub">INSURANCE HUB</span></span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav">
+        <a href="/">Home</a>
+        <details class="nav-dropdown"><summary>Insurance</summary><div class="nav-dropdown-menu"><a href="/health-insurance-bengaluru/">Health Insurance</a><a href="/term-life-insurance/">Term Life Insurance</a><a href="/car-insurance/">Car Insurance</a><a href="/bike-insurance/">Bike Insurance</a></div></details>
+        <a href="/insurance-premium-calculator/">Calculator</a><a href="/#about">Why NextGen</a><a href="/#faq">FAQs</a>
+        <a class="nav-cta" href="/#book-call"><span class="nav-cta-label">Book a free call</span><span class="nav-cta-arrow">→</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="theme-toggle-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"/></svg><svg class="theme-toggle-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><span class="theme-toggle-label">Dark mode</span></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <article class="legal-document">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> PLAN WITH CLARITY</div>
+          <h1>Insurance Premium Calculator for Term, Health and Motor Cover</h1>
+          <p>Explore indicative premium ranges using simplified assumptions. Adjust the details to see how they affect the estimate; results are for comparison and are not insurer quotes.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section calculator-section" id="calculator" aria-labelledby="calculator-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> INDICATIVE ESTIMATES</div>
+            <h2 id="calculator-heading">Insurance premiums, cover<br><span>and policy terms.</span></h2>
+          </div>
+          <p>Explore indicative estimates for term life, health and motor cover. Adjust the details to see how they affect the range.</p>
+        </div>
+        <div class="calculator-tabs" role="tablist" aria-label="Choose an insurance calculator">
+          <button class="calculator-tab" id="calc-tab-term" type="button" role="tab" aria-selected="true" aria-controls="calc-panel-term" tabindex="0" data-calculator-tab="term">Term Life</button>
+          <button class="calculator-tab" id="calc-tab-health" type="button" role="tab" aria-selected="false" aria-controls="calc-panel-health" tabindex="-1" data-calculator-tab="health">Health Insurance</button>
+          <button class="calculator-tab" id="calc-tab-motor" type="button" role="tab" aria-selected="false" aria-controls="calc-panel-motor" tabindex="-1" data-calculator-tab="motor">Motor Insurance</button>
+        </div>
+        <div class="calculator-layout">
+          <div class="calculator-inputs">
+            <div class="calculator-panel" id="calc-panel-term" role="tabpanel" aria-labelledby="calc-tab-term" data-calculator-panel="term">
+              <div class="calculator-panel-heading">
+                <h3>Term insurance premium details</h3>
+                <p>Choose the cover and policy details you want to explore.</p>
+              </div>
+              <div class="calculator-fields">
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="term-age">Age</label><output id="term-age-value" for="term-age">30 years</output></div>
+                  <input id="term-age" data-calculator-input type="range" min="18" max="60" step="1" value="30">
+                </div>
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="term-income">Annual income</label><output id="term-income-value" for="term-income">₹10 lakh</output></div>
+                  <input id="term-income" data-calculator-input type="range" min="300000" max="5000000" step="100000" value="1000000">
+                </div>
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="term-cover">Desired cover</label><output id="term-cover-value" for="term-cover">₹1 crore</output></div>
+                  <input id="term-cover" data-calculator-input type="range" min="5000000" max="50000000" step="500000" value="10000000">
+                </div>
+                <div class="calculator-field">
+                  <label for="term-years">Policy term</label>
+                  <select id="term-years" data-calculator-input>
+                    <option value="10">10 years</option>
+                    <option value="20">20 years</option>
+                    <option value="30" selected>30 years</option>
+                    <option value="40">40 years</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <span class="calculator-label">Tobacco use</span>
+                  <label class="calculator-switch" for="term-smoker">
+                    <input id="term-smoker" data-calculator-input type="checkbox" role="switch" aria-checked="false">
+                    <span class="calculator-switch-track" aria-hidden="true"><span></span></span>
+                    <span id="term-smoker-label">Non-Smoker</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="calculator-panel" id="calc-panel-health" role="tabpanel" aria-labelledby="calc-tab-health" data-calculator-panel="health" hidden>
+              <div class="calculator-panel-heading">
+                <h3>Health cover and waiting period details</h3>
+                <p>Estimate a retail health plan based on age, family size and sum insured.</p>
+              </div>
+              <div class="calculator-fields">
+                <div class="calculator-field">
+                  <label for="health-plan">Plan type</label>
+                  <select id="health-plan" data-calculator-input>
+                    <option value="individual" selected>Individual</option>
+                    <option value="family">Family Floater</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="health-age">Eldest member age</label><output id="health-age-value" for="health-age">35 years</output></div>
+                  <input id="health-age" data-calculator-input type="range" min="18" max="75" step="1" value="35">
+                </div>
+                <div class="calculator-field">
+                  <label for="health-adults">Number of adults</label>
+                  <select id="health-adults" data-calculator-input>
+                    <option value="1" selected>1 adult</option>
+                    <option value="2">2 adults</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <label for="health-children">Number of children</label>
+                  <select id="health-children" data-calculator-input>
+                    <option value="0" selected>0 children</option>
+                    <option value="1">1 child</option>
+                    <option value="2">2 children</option>
+                    <option value="3">3 children</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <label for="health-city">City tier</label>
+                  <select id="health-city" data-calculator-input>
+                    <option value="metro" selected>Metro</option>
+                    <option value="nonmetro">Non-Metro</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="health-cover">Sum insured</label><output id="health-cover-value" for="health-cover">₹10 lakh</output></div>
+                  <input id="health-cover" data-calculator-input type="range" min="500000" max="5000000" step="500000" value="1000000">
+                </div>
+              </div>
+            </div>
+            <div class="calculator-panel" id="calc-panel-motor" role="tabpanel" aria-labelledby="calc-tab-motor" data-calculator-panel="motor" hidden>
+              <div class="calculator-panel-heading">
+                <h3>Motor cover details</h3>
+                <p>Set your vehicle IDV and renewal details for an indicative estimate.</p>
+              </div>
+              <div class="calculator-fields">
+                <div class="calculator-field">
+                  <label for="motor-type">Vehicle type</label>
+                  <select id="motor-type" data-calculator-input>
+                    <option value="car" selected>Private Car</option>
+                    <option value="bike">Two-Wheeler</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <label for="motor-fuel">Fuel type</label>
+                  <select id="motor-fuel" data-calculator-input>
+                    <option value="petrol" selected>Petrol</option>
+                    <option value="diesel">Diesel</option>
+                    <option value="ev">EV</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <label for="motor-age">Vehicle age</label>
+                  <select id="motor-age" data-calculator-input>
+                    <option value="new" selected>New</option>
+                    <option value="1-3">1–3 yrs</option>
+                    <option value="3-5">3–5 yrs</option>
+                    <option value="5plus">5+ yrs</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <div class="calculator-field-heading"><label for="motor-idv">Insured Declared Value (IDV)</label><output id="motor-idv-value" for="motor-idv">₹6 lakh</output></div>
+                  <input id="motor-idv" data-calculator-input type="range" min="50000" max="2500000" step="50000" value="600000">
+                </div>
+                <div class="calculator-field">
+                  <label for="motor-ncb">No-Claim Bonus (NCB)</label>
+                  <select id="motor-ncb" data-calculator-input>
+                    <option value="0" selected>0%</option>
+                    <option value="20">20%</option>
+                    <option value="25">25%</option>
+                    <option value="35">35%</option>
+                    <option value="45">45%</option>
+                    <option value="50">50%</option>
+                  </select>
+                </div>
+                <div class="calculator-field">
+                  <span class="calculator-label">Optional add-on</span>
+                  <label class="calculator-check" for="motor-zero-dep">
+                    <input id="motor-zero-dep" data-calculator-input type="checkbox">
+                    <span>Zero-Depreciation</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="calculator-estimate" aria-label="Live premium estimate">
+            <div class="estimate-kicker"><span class="estimate-live-dot"></span> LIVE ESTIMATE</div>
+            <h3 id="calculator-estimate-title">Term Life</h3>
+            <div class="estimate-panels" id="calculator-live-results" aria-live="polite" aria-atomic="true">
+              <div class="estimate-panel" data-estimate-panel="term">
+                <div class="estimate-highlight">
+                  <span>Recommended cover</span>
+                  <strong id="term-recommended-cover">₹1.2 crore</strong>
+                  <small>12× annual income</small>
+                </div>
+                <div class="estimate-rows">
+                  <div><span>Monthly premium range</span><strong id="term-monthly-range">—</strong></div>
+                  <div><span>Annual premium range</span><strong id="term-annual-range">—</strong></div>
+                  <div><span>Estimate uses</span><strong id="term-estimate-basis">Desired cover</strong></div>
+                </div>
+              </div>
+              <div class="estimate-panel" data-estimate-panel="health" hidden>
+                <div class="estimate-highlight">
+                  <span>Estimated annual premium</span>
+                  <strong id="health-annual-range">—</strong>
+                  <small>Includes applicable GST</small>
+                </div>
+                <div class="estimate-rows">
+                  <div><span>Approximate daily cost</span><strong id="health-daily-range">—</strong></div>
+                  <div><span>GST estimate</span><strong id="health-gst">—</strong></div>
+                </div>
+              </div>
+              <div class="estimate-panel" data-estimate-panel="motor" hidden>
+                <div class="estimate-highlight">
+                  <span>Total annual premium range</span>
+                  <strong id="motor-total-range">—</strong>
+                  <small>Own damage + third-party + GST</small>
+                </div>
+                <div class="estimate-rows">
+                  <div><span>Own-damage estimate</span><strong id="motor-own-damage">—</strong></div>
+                  <div><span>Third-party estimate</span><strong id="motor-third-party">—</strong></div>
+                  <div><span>GST (18%) estimate</span><strong id="motor-gst">—</strong></div>
+                </div>
+                <p class="estimate-footnote">Third-party premium varies by engine capacity; this estimate uses a broad vehicle-type range. New-vehicle third-party cover may be multi-year, and add-on availability depends on the insurer and vehicle age.</p>
+              </div>
+            </div>
+            <p class="estimate-tax-note">Individual life and health estimates reflect current GST treatment. Motor estimates include an 18% GST assumption.</p>
+            <a class="btn btn-primary calculator-whatsapp" id="calculator-whatsapp" href="https://wa.me/918310903823" target="_blank" rel="noopener noreferrer">Get Exact Quote on WhatsApp <span aria-hidden="true">↗</span></a>
+            <p class="calculator-disclaimer">Note: Displayed figures are indicative estimates for comparison purposes. Final premiums depend on insurer underwriting and KYC.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="legal-document">
+          <h2>Understand the estimate</h2>
+          <p>These calculators use simplified assumptions and broad rate ranges. They do not provide insurer quotes, underwriting decisions or guarantees of coverage or price. Actual eligibility, premiums, benefits, taxes and policy terms depend on the insurer and selected policy.</p>
+          <p>For help understanding policy terms, speak with Naveen Kumar, Insurance Advisor (Ref. No. MBHI2502260033), in a free 15-minute clarity call.</p>
+          <a class="btn btn-primary" href="/#book-call">Book a free clarity call <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container legal-footer">
+      <a href="/">Home</a><a href="/health-insurance-bengaluru/">Health Insurance</a><a href="/term-life-insurance/">Term Life</a><a href="/car-insurance/">Car Insurance</a><a href="/bike-insurance/">Bike Insurance</a><a href="/insurance-premium-calculator/">Premium Calculator</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms.html">Terms</a>
+    </div>
+    <div class="container footer-disclosure">Insurance is the subject matter of solicitation. Policy benefits, exclusions, waiting periods, premiums and other conditions are subject to the terms of the respective insurer. Read the policy brochure and wording carefully before concluding a sale.</div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> NextGen Insurance Hub. All rights reserved.</span><a href="mailto:support@nextgeninsurancehub.in">support@nextgeninsurancehub.in</a></div>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>
